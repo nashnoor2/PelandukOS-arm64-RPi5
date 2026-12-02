@@ -1,0 +1,15 @@
+# Large binary disk images (exceed GitHub file size limits)
+*.iso
+*.img
+*.img.tmp
+*.img.xz
+*.img.gz
+*.img.zst
+*.zst
+
+# Temporary inspection/build directories
+.tmp_*
+.inspect/
+
+# macOS metadata
+.DS_Store
